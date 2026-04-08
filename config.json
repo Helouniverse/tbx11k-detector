@@ -1,0 +1,10 @@
+{
+  "data_dir": ".",
+  "save_dir": "experiments",
+  "batch_size": 16,
+  "epochs": 5,
+  "lr": 1e-4,
+  "weight_decay": 1e-4,
+  "lambda_attn": 0.5,
+  "img_size": 224
+}
